@@ -16,7 +16,7 @@ version = providers.gradleProperty("pluginVersion").get()
 
 // Set the JVM language level used to build the project.
 kotlin {
-    jvmToolchain(21)
+    jvmToolchain(25)
 }
 
 // Configure project's dependencies
@@ -102,7 +102,7 @@ intellijPlatform {
 
     pluginVerification {
         ides {
-            recommended()
+            create(org.jetbrains.intellij.platform.gradle.IntelliJPlatformType.WebStorm, "2026.3.0.1")
         }
     }
 }
