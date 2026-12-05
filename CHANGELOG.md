@@ -9,6 +9,9 @@
 - Preparation for ReferenceContributor
 - Preparation for CompletionContributor
 
+### Changed
+- Compatibility with WebStorm 2026.3 (build 263)
+
 ## 0.0.2
 ### Fixed
 - Pluigin description

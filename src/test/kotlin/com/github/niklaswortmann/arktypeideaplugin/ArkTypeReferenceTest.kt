@@ -30,7 +30,7 @@ class ArkTypeReferenceTest : BasePlatformTestCase() {
         """.trimIndent()
 
         // Configure the editor with the test content as a TypeScript file
-        myFixture.configureByText(JavaScriptFileType.INSTANCE, fileContent)
+        myFixture.configureByText(JavaScriptFileType, fileContent)
 
         // Manually find the scope element
         val file = myFixture.file
@@ -90,7 +90,7 @@ class ArkTypeReferenceTest : BasePlatformTestCase() {
         """.trimIndent()
 
         // Configure the editor with the test content as a TypeScript file
-        myFixture.configureByText(JavaScriptFileType.INSTANCE, fileContent)
+        myFixture.configureByText(JavaScriptFileType, fileContent)
 
         // Find the Id declaration in the TypeScript part
         val file = myFixture.file
